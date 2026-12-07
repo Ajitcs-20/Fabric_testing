@@ -14,18 +14,9 @@
 
 # Welcome to your new notebook
 # Type here in the cell editor to add code!
-print("hello world")
-
-
-# METADATA ********************
-
-# META {
-# META   "language": "python",
-# META   "language_group": "jupyter_python"
-# META }
-
-# CELL ********************
-
+a = 2
+b = 4
+print(a+b)
 
 # METADATA ********************
 

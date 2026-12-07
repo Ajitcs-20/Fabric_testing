@@ -2,10 +2,10 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
   "metadata": {
     "type": "Notebook",
-    "displayName": "hello world"
+    "displayName": "Dev_notebook"
   },
   "config": {
     "version": "2.0",
-    "logicalId": "81e835aa-0c6d-bb6a-4e5b-9d56e32e6efd"
+    "logicalId": "eff6d537-0c46-b5ba-44b9-8f5161f3eb3a"
   }
 }
